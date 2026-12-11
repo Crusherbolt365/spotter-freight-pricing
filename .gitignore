@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+catboost_info/
+artifacts/*.joblib
+output/pdf/previews/
+.ruff_cache/
+artifacts/*.log
+docs/
+artifacts/october_predictions.csv
+artifacts/reproduction*.json
+artifacts/data_overview.png
+artifacts/feature_importance.*

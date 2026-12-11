@@ -1,0 +1,4 @@
+fold,model,mae,rmse,mape_pct,bias_pct
+selection_1,lane_equipment_median (post-selection benchmark),207.24541918775566,749.0311099806357,8.433155041007913,-2.98821476569735
+selection_2,lane_equipment_median (post-selection benchmark),158.3251064531684,682.192043618299,6.837748799398493,2.0850608256683794
+october_audit,lane_equipment_median (post-selection benchmark),151.90833515582955,689.8416281316358,6.981486341631732,1.2260105657963938

@@ -1,0 +1,17 @@
+name: Verify freight prediction files
+on: [push, pull_request]
+jobs:
+  outputs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: pip
+      - run: pip install -r requirements.lock.txt
+      - run: python -m src.train
+      - run: python -m src.analyze
+      - run: python -m pytest tests -q
+      - run: python evaluation/score.py --predictions validation_predictions.csv --december-predictions december_predictions.csv
+      - run: python report/build_report.py

@@ -1,0 +1,14 @@
+{
+  "october_mae_day_bootstrap_95pct": [
+    80.43615723922818,
+    111.93705705037563
+  ],
+  "bootstrap_replicates": 3000,
+  "october_days": 31,
+  "october_large_residual_rows": 80,
+  "october_median_absolute_error": 21.19244514007005,
+  "october_error_p90": 87.61348607022067,
+  "october_error_p99": 1779.9613714362788,
+  "validation_unseen_city_rows": 1447,
+  "development_median_rpm": 2.1453480823707856
+}

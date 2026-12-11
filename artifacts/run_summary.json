@@ -1,0 +1,24 @@
+{
+  "selected_model": "catboost",
+  "selection_rule": "lowest mean all-row dollar MAE on the two selection folds; October excluded",
+  "selection_mae": {
+    "catboost": 120.25270798983061,
+    "catboost_market": 121.94266214834971,
+    "blend": 122.21586017935184,
+    "spline_market": 131.6218738670617,
+    "robust_spline": 133.7778451480529,
+    "quote_baseline": 224.38646631409586
+  },
+  "december_assumptions": {
+    "reference_rows": 21,
+    "reference": "training lane/equipment median",
+    "quote_signal": 2.11108,
+    "market_index": 1.0178
+  },
+  "december_min": 779.7808875661952,
+  "december_max": 786.1221569135876,
+  "validation_min": 181.03820379302235,
+  "validation_max": 7019.0890846786915,
+  "seed": 2026,
+  "label_policy": "all positive finite labelled rows retained; robust losses downweight extreme residuals"
+}
