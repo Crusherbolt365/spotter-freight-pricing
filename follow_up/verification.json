@@ -1,0 +1,8 @@
+{
+  "all_months_all_rows_verified": true,
+  "all_candidate_metrics_recomputed": true,
+  "candidate_prediction_schema_and_ids_verified": true,
+  "test_targets_and_ids_do_not_affect_predictions": true,
+  "model_serialization_verified": true,
+  "original_submission_files_unchanged": true
+}

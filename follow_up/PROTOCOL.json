@@ -1,0 +1,17 @@
+{
+  "purpose": "Local follow-up research motivated by reported external experiments; not independent confirmation of hidden-set performance.",
+  "baseline": "Published CatBoost with original features, 650 trees, depth 6, learning rate 0.055, log rate-per-mile MAE, seed 2026.",
+  "selection_folds": ["2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09"],
+  "training": "Expanding window: all available labelled dates strictly before each test month. All labels retained. Preprocessing fitted on the training fold only.",
+  "primary": "Unweighted mean all-row dollar MAE across the six test months.",
+  "secondary": ["all-row MAPE", "RMSE", "monthly stability", "equipment and distance slices"],
+  "base_candidates": ["baseline", "cat_recency_tau120", "cat_equipment", "cat_enriched", "cat_quote_dollar_weight", "cat_dollar_target", "lightgbm_l1", "robust_spline"],
+  "derived_candidates": ["cat_lgbm_log50", "lgbm_spline_log50", "lgbm_spline_log75", "cat_spline_log75"],
+  "candidate_limits": "One fixed configuration per candidate. Fixed training iterations; no early stopping using evaluation labels. No removal of unusual evaluation targets. No further parameter search in this run.",
+  "recency": "exp(-training-row age in days / 120), normalised to mean one; age measured from the last training date.",
+  "dollar_weight": "distance * quote_signal, normalised to mean one, applied to log-target MAE; this is an approximation to dollar weighting, not an exact dollar-loss objective.",
+  "promotion_screen": {"relative_mean_mae_gain_at_least": 0.03, "months_improved_at_least": 4, "maximum_single_month_relative_mae_regression": 0.10, "mean_mape_increase_at_most_percentage_points": 0.05},
+  "uncertainty": "Paired, month-stratified, circular seven-day block bootstrap, 3000 repetitions. Report conventional and family-adjusted intervals. These describe the observed periods, not future seasons or hidden labels.",
+  "october": "Report baseline and locked winner after monthly selection. October is previously seen and must be labelled exploratory, not a fresh untouched holdout. Do not use it to change the locked winner.",
+  "submission": "Keep the existing repository, report and prediction files unchanged during research. Store candidate predictions separately. Any improvement claim must distinguish observed validation improvement from unknown November-December accuracy."
+}

@@ -1,0 +1,96 @@
+{
+  "locked_winner": "cat_equipment",
+  "relative_mae_gain": 0.05036873471412939,
+  "months_improved": 5,
+  "maximum_monthly_relative_mae_regression": 0.03899148933591312,
+  "mean_mape_delta_percentage_points": -0.28899384552325547,
+  "passes_preregistered_screen": true,
+  "selection_summary": [
+    {
+      "model": "cat_equipment",
+      "mae": 150.13166049836045,
+      "mape_pct": 6.817812190677418,
+      "rmse": 629.4832462559315
+    },
+    {
+      "model": "cat_quote_dollar_weight",
+      "mae": 155.72510223641942,
+      "mape_pct": 7.068483238009009,
+      "rmse": 632.9624855502366
+    },
+    {
+      "model": "cat_recency_tau120",
+      "mae": 157.30328937676134,
+      "mape_pct": 7.039986343264943,
+      "rmse": 635.0575266411342
+    },
+    {
+      "model": "baseline",
+      "mae": 158.09468999861312,
+      "mape_pct": 7.106806036200673,
+      "rmse": 634.8905898822917
+    },
+    {
+      "model": "cat_dollar_target",
+      "mae": 158.4694650823773,
+      "mape_pct": 7.232418828044891,
+      "rmse": 632.0415568531165
+    },
+    {
+      "model": "cat_enriched",
+      "mae": 158.70832218987027,
+      "mape_pct": 7.094835774029686,
+      "rmse": 635.9048810651333
+    },
+    {
+      "model": "cat_lgbm_log50",
+      "mae": 158.85405830234382,
+      "mape_pct": 7.149381275063289,
+      "rmse": 637.0622897308971
+    },
+    {
+      "model": "cat_spline_log75",
+      "mae": 159.33415860872879,
+      "mape_pct": 7.1536643998157965,
+      "rmse": 635.2202145989364
+    },
+    {
+      "model": "lgbm_spline_log75",
+      "mae": 160.70283914696526,
+      "mape_pct": 7.224305505324996,
+      "rmse": 638.8348812562275
+    },
+    {
+      "model": "lightgbm_l1",
+      "mae": 161.028699267333,
+      "mape_pct": 7.257684374657589,
+      "rmse": 639.8836349358892
+    },
+    {
+      "model": "lgbm_spline_log50",
+      "mae": 163.34758901549523,
+      "mape_pct": 7.3207023562603455,
+      "rmse": 638.7416462344568
+    },
+    {
+      "model": "robust_spline",
+      "mae": 174.1653501329088,
+      "mape_pct": 7.727049675865313,
+      "rmse": 641.3498008067777
+    }
+  ],
+  "bootstrap": {
+    "method": "paired month-stratified circular seven-day block bootstrap",
+    "repetitions": 3000,
+    "mae_reduction_dollars_ci95": [
+      7.393125523961285,
+      8.544701732198833
+    ],
+    "family_adjusted_mae_reduction_dollars_interval": [
+      7.187479521621785,
+      8.811325495034536
+    ],
+    "family_candidates": 11,
+    "interpretation": "Observed-period uncertainty only; not proof of future or hidden-set gain."
+  }
+}

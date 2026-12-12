@@ -1,0 +1,19 @@
+{
+  "protocol_sha256": "ff4d464b913b2db1bb81c94ca84cd0cdabc21970bb5c1e0879f9c4c0ea31f23f",
+  "versions": {
+    "catboost": "1.2.10",
+    "lightgbm": "4.6.0",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.5.2"
+  },
+  "frozen_inputs": {
+    "src/model.py": "56a1a840ab88b2d47cfd005696d37cf4c7ca2041277702aad2ed103836ba918b",
+    "src/train.py": "6959253d8405b45fd714a4e7db1b020513170a582f459cff16d6673c6d86cc78",
+    "data/train-test.csv": "892980fd20bac7ac0ca4ec31d3981fca48d52dec88e4f02642ab955f1efb40fe",
+    "validation_predictions.csv": "d7bd2ae6fd37aed0884fc56078ca871355bf0c7941604f3a3a1691c14bc865d1",
+    "december_predictions.csv": "179df2781cba3a042d13378e40ccd2928f898725a637922f3158d71c3b6ca1eb",
+    "output/pdf/Freight_Rate_Report.pdf": "4dd7b70f0116d05bb0b941b0387ceaa4186021020c8652626bf81015258f7130"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "locked_winner": "cat_equipment",
+  "relative_mae_gain": 0.05036873471412939,
+  "months_improved": 5,
+  "maximum_monthly_relative_mae_regression": 0.03899148933591312,
+  "mean_mape_delta_percentage_points": -0.28899384552325547,
+  "passes_preregistered_screen": true,
+  "selection_summary": [
+    {
+      "model": "cat_equipment",
+      "mae": 150.13166049836045,
+      "mape_pct": 6.817812190677418,
+      "rmse": 629.4832462559315
+    },
+    {
+      "model": "cat_quote_dollar_weight",
+      "mae": 155.72510223641942,
+      "mape_pct": 7.068483238009009,
+      "rmse": 632.9624855502366
+    },
+    {
+      "model": "cat_recency_tau120",
+      "mae": 157.30328937676134,
+      "mape_pct": 7.039986343264943,
+      "rmse": 635.0575266411342
+    },
+    {
+      "model": "baseline",
+      "mae": 158.09468999861312,
+      "mape_pct": 7.106806036200673,
+      "rmse": 634.8905898822917
+    },
+    {
+      "model": "cat_dollar_target",
+      "mae": 158.4694650823773,
+      "mape_pct": 7.232418828044891,
+      "rmse": 632.0415568531165
+    },
+    {
+      "model": "cat_enriched",
+      "mae": 158.70832218987027,
+      "mape_pct": 7.094835774029686,
+      "rmse": 635.9048810651333
+    },
+    {
+      "model": "cat_lgbm_log50",
+      "mae": 158.85405830234382,
+      "mape_pct": 7.149381275063289,
+      "rmse": 637.0622897308971
+    },
+    {
+      "model": "cat_spline_log75",
+      "mae": 159.33415860872879,
+      "mape_pct": 7.1536643998157965,
+      "rmse": 635.2202145989364
+    },
+    {
+      "model": "lgbm_spline_log75",
+      "mae": 160.70283914696526,
+      "mape_pct": 7.224305505324996,
+      "rmse": 638.8348812562275
+    },
+    {
+      "model": "lightgbm_l1",
+      "mae": 161.028699267333,
+      "mape_pct": 7.257684374657589,
+      "rmse": 639.8836349358892
+    },
+    {
+      "model": "lgbm_spline_log50",
+      "mae": 163.34758901549523,
+      "mape_pct": 7.3207023562603455,
+      "rmse": 638.7416462344568
+    },
+    {
+      "model": "robust_spline",
+      "mae": 174.1653501329088,
+      "mape_pct": 7.727049675865313,
+      "rmse": 641.3498008067777
+    }
+  ],
+  "bootstrap": {
+    "method": "paired month-stratified circular seven-day block bootstrap",
+    "repetitions": 3000,
+    "mae_reduction_dollars_ci95": [
+      7.393125523961285,
+      8.544701732198833
+    ],
+    "family_adjusted_mae_reduction_dollars_interval": [
+      7.187479521621785,
+      8.811325495034536
+    ],
+    "family_candidates": 11,
+    "interpretation": "Observed-period uncertainty only; not proof of future or hidden-set gain."
+  },
+  "runtime_seconds": 1215.7800393104553,
+  "submission_inputs_unchanged": true,
+  "december_assumptions": {
+    "reference_rows": 21,
+    "reference": "training lane/equipment median",
+    "quote_signal": 2.11108,
+    "market_index": 1.0178
+  },
+  "reference_comparisons": [
+    {
+      "period": "June-July",
+      "model": "baseline",
+      "train_rows": 24023,
+      "test_rows": 9695,
+      "mae": 117.18783698202053,
+      "mape_pct": 4.334625762303641,
+      "rmse": 668.8570443781571,
+      "bias_pct": -0.8834379459481058
+    },
+    {
+      "period": "August-September",
+      "model": "baseline",
+      "train_rows": 33718,
+      "test_rows": 9429,
+      "mae": 123.31757899764068,
+      "mape_pct": 5.7264312948804825,
+      "rmse": 620.0409637242657,
+      "bias_pct": 0.6739396107158228
+    },
+    {
+      "period": "October exploratory",
+      "model": "baseline",
+      "train_rows": 43147,
+      "test_rows": 4853,
+      "mae": 95.92986749324024,
+      "mape_pct": 4.436861552645913,
+      "rmse": 645.9096469061145,
+      "bias_pct": 1.954982244465685
+    },
+    {
+      "period": "June-July",
+      "model": "cat_equipment",
+      "train_rows": 24023,
+      "test_rows": 9695,
+      "mae": 111.14065169265535,
+      "mape_pct": 4.179401479872281,
+      "rmse": 668.47695743962,
+      "bias_pct": -0.6646850948457073
+    },
+    {
+      "period": "August-September",
+      "model": "cat_equipment",
+      "train_rows": 33718,
+      "test_rows": 9429,
+      "mae": 126.173294458331,
+      "mape_pct": 5.791603817279748,
+      "rmse": 621.6347025837857,
+      "bias_pct": 0.703237183746619
+    },
+    {
+      "period": "October exploratory",
+      "model": "cat_equipment",
+      "train_rows": 43147,
+      "test_rows": 4853,
+      "mae": 94.41175892621558,
+      "mape_pct": 4.406044529022165,
+      "rmse": 645.4054747855752,
+      "bias_pct": 1.8892378940568606
+    }
+  ],
+  "candidate_prediction_rows": 12000
+}

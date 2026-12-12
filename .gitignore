@@ -9,5 +9,6 @@ artifacts/*.log
 docs/
 artifacts/october_predictions.csv
 artifacts/reproduction*.json
+follow_up/reproduced_predictions.csv
 artifacts/data_overview.png
 artifacts/feature_importance.*

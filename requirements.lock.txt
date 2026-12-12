@@ -31,3 +31,4 @@ threadpoolctl==3.8.0
 tomli==2.5.0
 typing_extensions==4.16.0
 tzdata==2026.6
+lightgbm==4.6.0

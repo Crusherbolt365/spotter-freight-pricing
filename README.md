@@ -6,7 +6,21 @@ Predicts the 12,000 November-December loads using the supplied January-October d
 - [Validation predictions](validation_predictions.csv)
 - [Fixed December predictions](december_predictions.csv)
 
-## Results
+## Latest follow-up
+
+The latest evaluated candidate trains a separate CatBoost model for Dry Van, Flatbed and Reefer. Its code, report and predictions are in `follow_up/`; the original baseline below remains unchanged for reproducible comparison.
+
+- [Latest report](follow_up/output/pdf/Freight_Follow_Up_Results.pdf)
+- [Latest 12,000-load predictions](follow_up/candidate_validation_predictions.csv)
+- [Latest fixed December predictions](follow_up/candidate_december_predictions.csv)
+- [Experiment and inference commands](follow_up/README.md)
+- [Full comparison results](follow_up/RESULTS.md)
+
+Across six expanding monthly checks (April-September), mean all-row dollar MAE fell from **$158.09 to $150.13 (5.04%)**, improving five of six months. August worsened. On the original three reference windows the reduction is **1.40%**, including a regression on August-September. October was previously examined and its follow-up comparison is exploratory. These are development results; hidden November-December accuracy is unknown.
+
+The latest candidate and original submission have separate paths to prevent mixing their reports or prediction files.
+
+## Original baseline results
 
 | Window | MAE ($) | MAPE | RMSE ($) |
 | --- | ---: | ---: | ---: |

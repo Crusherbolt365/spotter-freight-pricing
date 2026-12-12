@@ -10,6 +10,8 @@ jobs:
           python-version: "3.10"
           cache: pip
       - run: pip install -r requirements.lock.txt
+      - run: python follow_up/verify_research.py
+      - run: python evaluation/score.py --predictions follow_up/candidate_validation_predictions.csv --december-predictions follow_up/candidate_december_predictions.csv --output-dir follow_up/scorer_results
       - run: python -m src.train
       - run: python -m src.analyze
       - run: python -m pytest tests -q
